@@ -1,0 +1,65 @@
+## README
+  
+#100 の作業を生のnodejsを使って実現します  
+  
+### nodejs のインストール
+  
+Node.js をインストールする環境
+```
+yokomichi@Ubuntu16OnMacBook:~$ cat /etc/lsb-release 
+DISTRIB_ID=Ubuntu
+DISTRIB_RELEASE=16.04
+DISTRIB_CODENAME=xenial
+DISTRIB_DESCRIPTION="Ubuntu 16.04.5 LTS"
+
+```
+  
+まずは以下コマンドで `nodejs` と `npm` をインストール  
+```
+$ sudo apt install nodejs npm  
+```
+osの状態によっては  
+```
+Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?  
+```
+となってインストールできないことがあるので、この場合  
+```
+$ sudo apt update
+```
+して  
+```
+$ apt list ―upgradable
+```
+続いて  
+```
+$ sudo apt upgrade
+```
+してから再度  
+```
+$ sudo apt install nodejs npm
+```
+#### 最新版を入れる場合
+```
+$ sudo n latest
+```
+#### 安定板を入れる場合
+```
+$ sudo n stable
+```
+バージョン確認  
+```
+yokomichi@Ubuntu16OnMacBook:~$ node -v
+v10.8.0
+yokomichi@Ubuntu16OnMacBook:~$ npm -v
+6.2.0
+yokomichi@Ubuntu16OnMacBook:~$ n --version
+2.1.12
+```
+  
+aptでインストールしたnodejsとnpmのアンインストール  
+```
+$ sudo apt purge nodejs npm
+```
+```
+$ sudo apt autoremove
+```
