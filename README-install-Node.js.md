@@ -18,7 +18,7 @@ DISTRIB_DESCRIPTION="Ubuntu 16.04.5 LTS"
 ```
 $ sudo apt install nodejs npm  
 ```
-osの状態によっては  
+os の状態によっては  
 ```
 Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?  
 ```
@@ -56,7 +56,7 @@ yokomichi@Ubuntu16OnMacBook:~$ n --version
 2.1.12
 ```
   
-aptでインストールしたnodejsとnpmのアンインストール  
+apt でインストールした nodejs と npm のアンインストール  
 ```
 $ sudo apt purge nodejs npm
 ```
