@@ -92,3 +92,17 @@ $ npm install mysql --save
 ここでは `--save` オプションをつけてローカルにインストールしました  
 package.json に追記されます  
   
+### マイグレーション
+マイグレーション用のモジュールをインストールします
+#### インストール
+```
+$ npm install db-migrate --save
+```
+`--save` オプションをつけてるのでローカルにインストールされます  
+  
+`db-migrate` が DB を操作するのに必要なモジュールをインストールします  
+#### インストール
+```
+$ npm install db-migrate-mysql --save
+```
+ここでも `--save` オプションをつけてローカルにインストールします  
