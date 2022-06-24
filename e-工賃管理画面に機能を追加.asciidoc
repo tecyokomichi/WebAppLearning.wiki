@@ -19,7 +19,7 @@ e-工賃の管理業務のひとつ、ライセンスが切れるユーザさん
 その頃は聞き流していたこれを実装  
   
 管理者画面から対象のライセンスに対して更新案内のメール送信可能に  
-https://github.com/tecowl/e-coachn/issues/400  の対応としての作業    
+https://github.com/tecowl/e-coachn/issues/400 の対応としての作業   
 https://github.com/tecowl/e-coachn/pull/402    
   
 - route の追加  
