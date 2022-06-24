@@ -45,6 +45,7 @@ https://github.com/tecowl/e-coachn/pull/411
 # 感想
 今回感じたのは自分のこととして考えることの重要さ  
 やりたいこと  
+  
 - 作業点数表検索機能 API 売り
 - AmazonPay の導入
   
